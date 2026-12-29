@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Navigation drawer in Compose</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#085F85"/>
+      <stop offset="1" stop-color="#152F52"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="28" width="84" height="72" rx="11"/>
+    <path d="M62 30v68M34 47h15M34 64h15M34 81h9"/>
+    <rect x="31" y="59" width="23" height="10" rx="5" fill="#8AF1D4" stroke="none"/>
+  </g>
+</svg>
